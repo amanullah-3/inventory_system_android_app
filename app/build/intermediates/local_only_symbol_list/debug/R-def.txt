@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+id btn_add
+id input_category
+id input_name
+id input_price
+id input_quantity
+id product_category
+id product_list_container
+id product_name
+id product_price
+id product_quantity
+layout activity_main
+layout item_product
+mipmap ic_launcher
+string app_name
+style Theme.SimpleInventory
